@@ -49,7 +49,6 @@ namespace SISTEMA_PYMES_03
             resultado = comando.ExecuteNonQuery();
             cn.Close(); cn.Dispose();
             if (resultado > 0) return true; else return false;
-
         }
         public override bool Eliminar(int reg)
         {
