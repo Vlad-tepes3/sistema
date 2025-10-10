@@ -1,0 +1,10 @@
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.csproj.AssemblyReference.cache
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.Form1.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.frmArticulos.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.frmClientes.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.frmMenu.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.frmProveedores.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.Properties.Resources.resources
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.csproj.GenerateResource.cache
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.csproj.CoreCompileInputs.cache
+C:\Git\sistema\SISTEMA_PYMES_03\SISTEMA_PYMES_03\obj\x86\Debug\SISTEMA_PYMES_03.FrmMarcas.resources

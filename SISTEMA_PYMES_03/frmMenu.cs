@@ -57,5 +57,12 @@ namespace SISTEMA_PYMES_03
             fa.Show();
             this.Hide();
         }
+
+        private void marcasToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmMarcas fm = new FrmMarcas();
+            fm.Show();
+            this.Hide();
+        }
     }
 }
